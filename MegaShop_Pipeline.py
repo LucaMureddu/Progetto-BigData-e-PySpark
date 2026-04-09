@@ -9,9 +9,6 @@ from pyspark.sql import SparkSession
 from pyspark.sql.functions import col, sum as _sum
 from pyspark.sql.types import StructType, StructField, StringType, DoubleType, IntegerType
 
-# python3 MegaShop_Pipeline.py
-
-
 # Spegniamo tutti gli avvisi inutili per una migliore leggibilità dei risultati
 warnings.filterwarnings("ignore")
 os.environ["SPARK_LOCAL_IP"] = "127.0.0.1"
